@@ -1,4 +1,4 @@
-Cybersecurity Portfolio
+# Cybersecurity Portfolio
 
 Welcome to my Cybersecurity Portfolio!
 
@@ -6,27 +6,22 @@ This repository documents my journey in cybersecurity through hands-on labs, pra
 
 My goal is to develop practical skills in offensive security, defensive security, networking, and system administration.
 
-📚 Table of Contents
+---
 
-01 - Fundamentals
+## 📚 Table of Contents
 
-02 - Pentesting
+- [01 - Fundamentals](#01---fundamentals)
+- [02 - Pentesting](#02---pentesting)
+- [03 - Web Security](#03---web-security)
+- [04 - Active Directory](#04---active-directory)
+- [05 - Blue Team](#05---blue-team)
+- [06 - Digital Forensics](#06---digital-forensics)
+- [07 - CTF Writeups](#07---ctf-writeups)
+- [08 - Tools and Scripts](#08---tools-and-scripts)
 
-03 - Web Security
+---
 
-04 - Active Directory
-
-05 - Blue Team
-
-06 - Digital Forensics
-
-07 - CTF Writeups
-
-08 - Tools and Scripts
-
-Lab Documentation Template
-
-01 - Fundamentals
+## 01 - Fundamentals
 
 Foundational knowledge required for cybersecurity.
 
@@ -36,88 +31,77 @@ Linux
 
 Basic Commands
 
-02 - Pentesting
+## 02 - Pentesting
 
 Hands-on penetration testing labs and practical exercises.
 
-DockerLabs
+**DockerLabs**
 
-Very Easy
+- Very Easy
+  - FirstHacking
+- Easy
+  - Elevator
 
-FirstHacking
-
-Easy
-
-Elevator
-
-03 - Web Security
+## 03 - Web Security
 
 Web application security, common vulnerabilities, and practical testing.
 
-
-04 - Active Directory
+## 04 - Active Directory
 
 Active Directory security, enumeration, attacks, and defense.
 
-Coming soon.
+*Coming soon.*
 
-05 - Blue Team
+## 05 - Blue Team
 
 Defensive security, monitoring, log analysis, and incident response.
 
-Coming soon.
+*Coming soon.*
 
-06 - Digital Forensics
+## 06 - Digital Forensics
 
 Digital evidence analysis, investigation techniques, and forensic tools.
 
-Coming soon.
+*Coming soon.*
 
-07 - CTF Writeups
+## 07 - CTF Writeups
 
 Capture The Flag challenges and technical walkthroughs.
 
-
-08 - Tools and Scripts
+## 08 - Tools and Scripts
 
 Documentation and practical examples of cybersecurity tools.
 
+- Scripts
+- Lab Documentation Template
 
-Scripts
+---
 
-Lab Documentation Template
-
-All lab writeups follow a consistent documentation structure.
-
-Lab Template
-
-🧰 Technologies and Tools
+## 🧰 Technologies and Tools
 
 Tools and technologies explored throughout this portfolio:
 
-Linux
+- Linux
+- Windows
 
-Windows
+---
 
+## 🎯 Goals
 
-🎯 Goals
+- Strengthen networking and Linux fundamentals.
+- Develop practical penetration testing skills.
+- Understand web application vulnerabilities.
+- Explore Active Directory security.
+- Develop Blue Team and digital forensics knowledge.
+- Document hands-on cybersecurity labs.
 
-Strengthen networking and Linux fundamentals.
+---
 
-Develop practical penetration testing skills.
-
-Understand web application vulnerabilities.
-
-Explore Active Directory security.
-
-Develop Blue Team and digital forensics knowledge.
-
-Document hands-on cybersecurity labs.
-
-⚠️ Disclaimer
+## ⚠️ Disclaimer
 
 All activities documented in this repository are conducted for educational purposes in authorized lab environments.
 
 This portfolio does not promote unauthorized access to systems or networks.
 
-Learning by doing. Securing by understanding.
+---
+
